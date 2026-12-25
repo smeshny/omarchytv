@@ -1,0 +1,1 @@
+Android TV 14 emulator screenshots for piermark/omarchytv#205. The test video uses the launcher's bundled Liftoff Sunset wallpaper by Tom Ballard. See launcher/WALLPAPER-PROVENANCE.csv in the main branch.
